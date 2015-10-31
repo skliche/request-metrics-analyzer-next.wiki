@@ -11,4 +11,6 @@ If you are NOT working directly on the server (e.g. only have the SystemOut.log 
 
 1. Create a directory containing the log files you want to analyze
 2. Move all SystemOut.log files you want to analyze to the directory
-3. For preprocessing the log files in the directory use the same grep command (grep -H "PMR0003I" SystemOut*.log > metrics.txt)
+3. For preprocessing the log files in the directory use the same grep command 
+
+		grep -H "PMR0003I" SystemOut*.log > metrics.txt
