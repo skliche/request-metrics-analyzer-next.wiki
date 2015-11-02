@@ -5,7 +5,7 @@ If you are working directly on the server:
 1. Open a terminal in the Websphere Application Server log directory (containing the SystemOut.log files)
 2. For preprocessing the log files in the directory use the following command
 		
-		grep -H "PMR0003I" SystemOut*.log > metrics.txt
+		grep -H "PMRM0003I" SystemOut*.log > metrics.txt
 		
 If you are NOT working directly on the server (e.g. only have the SystemOut.log files):
 
@@ -13,4 +13,4 @@ If you are NOT working directly on the server (e.g. only have the SystemOut.log 
 2. Move all SystemOut.log files you want to analyze to the directory
 3. For preprocessing the log files in the directory use the same grep command 
 
-		grep -H "PMR0003I" SystemOut*.log > metrics.txt
+		grep -H "PMRM0003I" SystemOut*.log > metrics.txt
