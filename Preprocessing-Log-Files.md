@@ -15,6 +15,6 @@ If you are NOT working directly on the server (e.g. only have the SystemOut.log 
 
 		grep -H "PMRM0003I" SystemOut*.log > metrics.txt
 
-__
+___
 
 The "-H" operator ensures that the file name of the log file is written at the beginning of each line in the metrics file. We need this for proper line processing.
