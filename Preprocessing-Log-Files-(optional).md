@@ -1,4 +1,5 @@
-In order to effectively analyze the generated files, it is required to preprocess the files you want to analyze before you load them via RMA. We are using grep to filter out all relevant log entries from request metrics.
+In order to effectively analyze the generated files, it is useful to preprocess the files you want to analyze before you load them via RMA. With preprocessing unnecessary data is removed from SystemOut and the parsing of the data is faster in RMA.
+We are using grep to filter out all relevant log entries from request metrics.
 ___
 If you are working directly on the server:
 	
